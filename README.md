@@ -14,6 +14,8 @@
   <a href="mailto:uthomazdev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+</br>
+
 Front-End Developer and UI/UX Designer with a degree in Computer Science, focused on building modern websites and creating intuitive digital experiences.
 
 I enjoy working at the intersection of design and development, turning ideas into functional interfaces through thoughtful design, clean code, and attention to detail. My work combines technical implementation with user-centered design to create digital experiences that are both visually engaging and practical.
