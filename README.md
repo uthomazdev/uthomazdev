@@ -28,22 +28,6 @@ With a degree in Computer Science, I work as a Freelance Front-End Developer, cr
 
 Throughout my journey, I have explored the connection between technology and design — developing projects that bring together creative thinking and technical solutions, with a focus on intuitive interfaces, clear navigation, and functionality.
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/banner-dark.jpg"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/banner-light.jpg"
-  >
-  <img
-    alt="João Victor Thomaz Cardoso — Front-End Developer & UI/UX Designer"
-    src="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/banner-dark.jpg"
-    width="100%"
-  >
-</picture>
-
 ### SELECTED PROJECTS
 
 <table>
