@@ -4,7 +4,7 @@
 
 <p align="left">
   <img
-    src="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/logo-text.png"
+    src="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/logo-text.svg"
     alt="UTHOMAZ DEV"
     width="220"
   >
