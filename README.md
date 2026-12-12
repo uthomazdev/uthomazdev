@@ -2,7 +2,13 @@
   <img align="right"  alt="Rimuru-gif"  height="30%" width="30%" src="https://c.tenor.com/RIpC1K5hOCUAAAAd/rimuru-tempest-tensei-shitara-slime-datta-ken.gif">
 </div>
 
-### Socials
+<p align="left">
+  <img
+    src="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/logo-text.png"
+    alt="UTHOMAZ DEV"
+    width="220"
+  >
+</p>
 
   ##
 
