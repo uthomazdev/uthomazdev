@@ -1,8 +1,17 @@
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="João Victor Thomaz Cardoso — Front-End Developer & UI/UX Designer" src="assets/banner-dark.png" width="100%">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/banner-dark.jpg"
+  >
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/banner-light.jpg"
+  >
+  <img
+    alt="João Victor Thomaz Cardoso — Front-End Developer & UI/UX Designer"
+    src="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/banner-dark.jpg"
+    width="100%"
+  >
 </picture>
 
 <p align="right">
@@ -24,32 +33,16 @@ Currently: developing web projects using React, Next.js, and Tailwind CSS, while
 
 <table>
   <tr>
-    <td><b>Languages</b></td>
-    <td>JavaScript &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS</td>
+    <td><b>FRONT-END</b></td>
+    <td>React &nbsp;/&nbsp; Next.js &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; Tailwind CSS</td>
   </tr>
   <tr>
-    <td><b>Front-End</b></td>
-    <td>React.js &nbsp;/&nbsp; Next.js &nbsp;/&nbsp; Tailwind CSS</td>
+    <td><b>BACK-END</b></td>
+    <td>C# &nbsp;/&nbsp; PHP &nbsp;/&nbsp; SQL</td>
   </tr>
   <tr>
-    <td><b>Back-End</b></td>
-    <td>C# &nbsp;/&nbsp; PHP &nbsp;/&nbsp; REST APIs</td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>SQL &nbsp;/&nbsp; MySQL</td>
-  </tr>
-  <tr>
-    <td><b>UI/UX Design</b></td>
-    <td>Figma &nbsp;/&nbsp; Wireframing &nbsp;/&nbsp; Prototyping &nbsp;/&nbsp; Design Systems</td>
-  </tr>
-  <tr>
-    <td><b>Creative Tools</b></td>
-    <td>Photoshop &nbsp;/&nbsp; Illustrator &nbsp;/&nbsp; After Effects</td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>Git &nbsp;/&nbsp; GitHub &nbsp;/&nbsp; VS Code</td>
+    <td><b>DESIGN</b></td>
+    <td>Figma &nbsp;/&nbsp; Photoshop &nbsp;/&nbsp; Illustrator &nbsp;/&nbsp; After Effects</td>
   </tr>
 </table>
 
