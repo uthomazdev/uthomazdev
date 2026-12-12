@@ -38,7 +38,7 @@ Currently: developing web projects using React, Next.js, and Tailwind CSS, while
   </tr>
   <tr>
     <td><b>BACK-END</b></td>
-    <td>C# &nbsp;/&nbsp; PHP &nbsp;/&nbsp; SQL</td>
+    <td>C &nbsp;/&nbsp; C# &nbsp;/&nbsp; PHP &nbsp;/&nbsp; SQL</td>
   </tr>
   <tr>
     <td><b>DESIGN</b></td>
