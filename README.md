@@ -2,7 +2,7 @@
   <img align="right"  alt="Rimuru-gif"  height="30%" width="30%" src="https://c.tenor.com/RIpC1K5hOCUAAAAd/rimuru-tempest-tensei-shitara-slime-datta-ken.gif">
 </div>
 
-### SOCIALS
+### Socials
 
   ##
 
@@ -16,7 +16,7 @@
 
 </br>
 
-### ABOUT ME
+### About me
 
 With a degree in Computer Science, I work as a Freelance Front-End Developer, creating websites and digital solutions that combine functionality, creativity, and design.
 
@@ -38,7 +38,7 @@ Throughout my journey, I have explored the connection between technology and des
   >
 </picture>
 
-### SELECTED PROJECTS
+### Selected projects
 
 <table>
   <tr>
