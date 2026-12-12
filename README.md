@@ -2,7 +2,7 @@
   <img align="right"  alt="Rimuru-gif"  height="30%" width="30%" src="https://c.tenor.com/RIpC1K5hOCUAAAAd/rimuru-tempest-tensei-shitara-slime-datta-ken.gif">
 </div>
 
-### Find me
+### SOCIALS
 
   ##
 
@@ -16,11 +16,11 @@
 
 </br>
 
-Front-End Developer and UI/UX Designer with a degree in Computer Science, focused on building modern websites and creating intuitive digital experiences.
+### ABOUT ME
 
-I enjoy working at the intersection of design and development, turning ideas into functional interfaces through thoughtful design, clean code, and attention to detail. My work combines technical implementation with user-centered design to create digital experiences that are both visually engaging and practical.
+With a degree in Computer Science, I work as a Freelance Front-End Developer, creating websites and digital solutions that combine functionality, creativity, and design.
 
-Currently: developing web projects using React, Next.js, and Tailwind CSS, while continuously exploring new technologies and improving my skills in front-end development and UI/UX design.
+Throughout my journey, I have explored the connection between technology and design — developing projects that bring together creative thinking and technical solutions, with a focus on intuitive interfaces, clear navigation, and functionality.
 
 <picture>
   <source
@@ -38,7 +38,7 @@ Currently: developing web projects using React, Next.js, and Tailwind CSS, while
   >
 </picture>
 
-### Selected work
+### SELECTED PROJECTS
 
 <table>
   <tr>
