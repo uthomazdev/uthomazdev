@@ -86,20 +86,3 @@ Currently: developing web projects using React, Next.js, and Tailwind CSS, while
     </td>
   </tr>
 </table>
-
-### Tools
-
-<table>
-  <tr>
-    <td><b>FRONT-END</b></td>
-    <td>React &nbsp;/&nbsp; Next.js &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; Tailwind CSS</td>
-  </tr>
-  <tr>
-    <td><b>BACK-END</b></td>
-    <td>C &nbsp;/&nbsp; C# &nbsp;/&nbsp; PHP &nbsp;/&nbsp; SQL</td>
-  </tr>
-  <tr>
-    <td><b>DESIGN</b></td>
-    <td>Figma &nbsp;/&nbsp; Photoshop &nbsp;/&nbsp; Illustrator &nbsp;/&nbsp; After Effects</td>
-  </tr>
-</table>
