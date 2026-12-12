@@ -22,7 +22,7 @@
 
 </br>
 
-### About me
+### ABOUT ME
 
 With a degree in Computer Science, I work as a Freelance Front-End Developer, creating websites and digital solutions that combine functionality, creativity, and design.
 
@@ -44,7 +44,7 @@ Throughout my journey, I have explored the connection between technology and des
   >
 </picture>
 
-### Selected projects
+### SELECTED PROJECTS
 
 <table>
   <tr>
