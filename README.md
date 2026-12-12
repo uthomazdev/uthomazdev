@@ -6,7 +6,7 @@
   <img
     src="https://raw.githubusercontent.com/uthomazdev/uthomazdev/main/assets/logo-text.svg"
     alt="UTHOMAZ DEV"
-    width="220"
+    width="120"
   >
 </p>
 
